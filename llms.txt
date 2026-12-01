@@ -1,0 +1,8 @@
+# Detetive: casos fechados
+
+> Jogo de investigação no navegador, por javaijafoi. Você reabre casos arquivados em um terminal retrô (CRT verde): lê documentos, interroga pessoas, pede diligências e acusa o culpado. O objetivo é resolver no menor tempo. Um caso novo por semana (planejado).
+
+- [Jogar](https://detetive.javaijafoi.dev/): terminal do caso atual
+- [Caso 01: O Relojoeiro de Campden Hill](https://detetive.javaijafoi.dev/casos/caso-01/): sinopse sem spoiler (Londres, 1889, com Sherlock Holmes)
+- Código e README: https://github.com/javaijafoi/detetive
+- Portfólio: https://javaijafoi.dev
