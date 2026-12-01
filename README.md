@@ -4,6 +4,9 @@ Jogo de investigação no navegador: você reabre um caso arquivado em um termin
 
 **Caso 01: O Relojoeiro de Campden Hill** (Londres, 1889, com Sherlock Holmes). Caso original; Holmes e Watson são de domínio público.
 
+## História
+Você é um detetive aposentado que recebe um notebook antigo e um bilhete da "Fundação Reabertura": resolva casos arquivados e receba honorários (fictícios, em R$). O honorário base é R$ 1.500 e cai com tempo, dicas e palpites errados (piso R$ 200). Meta: pagar o aluguel (R$ 3.000).
+
 ## Estado do protótipo
 - HTML/CSS/JS puros, sem build. Casos são dados em `js/caso01.js`.
 - Progresso e tempo ficam no `localStorage`.
