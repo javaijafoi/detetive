@@ -7,6 +7,14 @@ window.CASO = {
   titulo: "O Relojoeiro de Campden Hill",
   local: "Campden Hill, Kensington · Londres",
   ano: 1889,
+  /* história de entrada (páginas, uma por tela) */
+  historia: [
+    { tit: "A CAIXA", txt: "Você foi detetive durante vinte e dois anos. Aposentou-se há três, com uma pensão que não cobre nem o aluguel.\n\nNesta terça-feira, o carteiro deixou na porta uma caixa de papelão sem remetente. Dentro, embrulhado em jornal velho, um notebook antigo, de bateria inchada e teclas gastas. E um bilhete." },
+    { tit: "O BILHETE", txt: "\"Este aparelho guarda o Arquivo Central: casos que foram dados como encerrados e nunca deveriam ter sido.\n\nResolva-os. Cada solução comprovada será paga em honorários. Quanto mais rápido e mais limpo o seu trabalho, maior o pagamento.\n\nNão responda esta carta. Não procure o remetente.\n\n— Fundação Reabertura\"" },
+    { tit: "A CONTA", txt: "Você olha a pilha de boletos na mesa. O aluguel vence na sexta: R$ 3.000.\n\nNinguém manda um notebook de presente a um aposentado por simpatia. Mas ninguém recusa um trabalho que paga quando a geladeira está vazia.\n\nVocê aperta o botão de ligar. A tela demora, tosse, e acende em verde." },
+    { tit: "ARQUIVO CENTRAL", txt: "BIOS v1.0 ........ OK\nMEMÓRIA ........... OK\nARQUIVO CENTRAL ... 1 CASO DISPONÍVEL\n\nHONORÁRIO BASE POR CASO: R$ 1.500\nDESCONTO POR TEMPO, DICAS E PALPITES ERRADOS\nPISO: R$ 200\n\nPRIMEIRO CASO: Londres, 1889. Encerrado como suicídio.\nUm detetive de nome conhecido escreveu na capa: \"Não me convence.\"" }
+  ],
+  economia: { base: 1500, porMinuto: 12, piso: 200, aluguel: 3000 },
   abertura: [
     "ARQUIVO CENTRAL · SCOTLAND YARD · TERMINAL 07",
     "",
